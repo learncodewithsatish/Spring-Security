@@ -1,0 +1,6 @@
+package com.springsecurity.constants;
+
+public class SecurityConstants {
+
+    public static final String SECRET_KEY = "ADFIUEIUBDCIEBUDJFBEIUCDNBIUEFYDOSI1253DBCEUUSDJSBCSVYCDCILBDYSDVYEUVYCSDHCUGFHDSVFJHVUFDVKDHCVDROCDYUDH";
+}
